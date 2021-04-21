@@ -1,6 +1,6 @@
 Use Case Diagram
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/use%20case.png)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/Report/images/use%20case.png)
 
 1.1. Use case description:
 o View products:
@@ -39,12 +39,12 @@ o Calculate to subtotals:
 
 1.2. Use case specification
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/Add%20to%20cart%20uml.png)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/Report/images/Add%20to%20cart%20uml.png)
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/remove%20product%20uml.png)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/Report/images/remove%20product%20uml.png)
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/update%20uml.png)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/Report/images/update%20uml.png)
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/update%20status%20uml.png)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/Report/images/update%20status%20uml.png)
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/calculate%20uml.png)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/Report/images/calculate%20uml.png)
