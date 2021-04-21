@@ -1,6 +1,6 @@
 The Home Screen will consist of screen were one can browse through the products which we have on our website.It includes 3 main layouts (New phone, specific price, bestseller) and 3 sub layouts (banner area, ad area, blog area).
 
-![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/wiki_images/banner.PNG)
+![](https://github.com/phongbaotap789/ToolsAndEnvironmentFinal/blob/main/images/banner.PNG)
 
 Figure 1.2.1: Banner area layout interface
 
